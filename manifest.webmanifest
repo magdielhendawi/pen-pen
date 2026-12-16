@@ -1,0 +1,12 @@
+{
+  "name": "roshetat13-16-2026 - Copy",
+  "short_name": "roshetat13-16-2026 - Copy",
+  "id": "com.example.gamename16",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
